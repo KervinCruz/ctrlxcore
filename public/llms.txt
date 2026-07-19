@@ -1,0 +1,28 @@
+# CTRLX Core
+
+> Studio de desarrollo de software a medida para empresas en República Dominicana y Latinoamérica.
+
+CTRLX Core es un equipo técnico especializado en construir soluciones de software exactas para cada negocio — no software genérico ni adaptaciones, sino sistemas diseñados desde cero para resolver problemas concretos.
+
+## Servicios
+
+- **Desarrollo de Software**: Aplicaciones web y móviles construidas para escalar. Código limpio, arquitectura sólida y sin deuda técnica desde el primer día hasta producción.
+- **Business Analytics**: Transformamos datos empresariales en dashboards en tiempo real y reportes accionables que eliminan la intuición y aceleran decisiones.
+- **Automatización de Procesos**: Identificamos y automatizamos procesos manuales y repetitivos para reducir costos operativos y liberar al equipo humano para trabajo de mayor valor.
+- **Integraciones Empresariales**: Conectamos APIs, ERPs, CRMs y plataformas externas en un ecosistema unificado que funciona como uno solo.
+
+## Por qué elegirnos
+
+- Sin excusas, solo resultados: entregables claros definidos desde el día uno.
+- Velocidad desde la semana uno: valor visible en cada sprint, no solo facturas.
+- Tecnología que escala: decisiones técnicas pensadas para el crecimiento a largo plazo, no para beneficio inmediato.
+
+## Filosofía
+
+"No somos una agencia. Somos el equipo técnico que tu empresa necesitaba desde el principio." — CTRLX Core
+
+## Contacto
+
+- Teléfono / WhatsApp: +1 (809) 499-5583
+- Sitio web: https://portal.ctrlxcore.com
+- Respuesta garantizada en menos de 24 horas.
